@@ -42,7 +42,8 @@ consciente.
 
 ## Que parte do livro viu?
 
-Antes de escrever «não encontrei», acrescente ao diário uma linha por sequência de atos.
+As datas do catálogo não dizem que páginas leu. Junte à linha da consulta uma nota
+de cobertura por sequência de atos.
 Separe a posição no visualizador, o nome do ficheiro, o fólio e o número do assento.
 Siga a ordem do visualizador. Ordenar pelos identificadores internos pode trocar as páginas.
 
@@ -50,11 +51,17 @@ No [livro PT/ADBJA/PRQ/MRA04/001/B048](https://digitarq.arquivos.pt/documentDeta
 do Arquivo Distrital de Beja, a lista tem 56 imagens. Eis uma **amostra** lida em
 30 de dezembro de 2026 (nível `imagem`).
 
-| Imagem | O que se lê |
+| Sufixo do ficheiro | O que se lê |
 | --- | --- |
 | [m0003](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=35974760) | Batismo n.º 1, 6 de janeiro de 1900. |
 | [m0050](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=35974788) | Batismo n.º 48, 30 de dezembro de 1900. |
 | [m0052](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=35974790) | Impresso de batismo por preencher. |
+
+Exemplo de linha de consulta com a posição na lista e o nome do ficheiro:
+
+```
+2026-12-30 | beja | batismos de 1900 | PT/ADBJA/PRQ/MRA04/001/B048 | imagem | posição 3, PT-ADBJA-PRQ-MRA04-001-B048_m0003.jpg, fólio não anotado, assento 1 | conferir o assento seguinte
+```
 
 Os extremos não garantem que se leram os 48 assentos. Se mudar o tipo de ato ou o ano,
 abra nova linha. Se a numeração saltar, anote as imagens de ambos os lados, reveja os
