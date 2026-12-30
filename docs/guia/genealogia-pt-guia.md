@@ -841,20 +841,22 @@ na imagem.
 ## Quando uma palavra decide a filiação
 
 Se a dúvida está entre «filho» e «afilhado», experimente duas leituras independentes.
-Pode fazê-lo com pessoas ou, se houver autorização, com agentes separados.
+Pode fazê-lo com pessoas ou, com autorização de quem pode permitir a partilha, com agentes separados.
 
 1. Aplique primeiro as regras de [privacidade](https://github.com/TomasVSantos/genealogia-pt/blob/main/metodo/08-privacidade.md). Se houver dados de
    pessoas vivas ou dúvidas sobre a partilha, fique pela leitura local e individual.
    Dê a cada leitor acesso apenas de leitura ao excerto autorizado, com linhas vizinhas.
    Exclua a árvore, as conversas anteriores e o acesso a outros ficheiros ou à rede.
+   Mesmo sem acesso à rede para pesquisas, um agente que use um modelo remoto envia
+   o excerto para fora do computador.
 2. Sem revelar a hipótese nem a outra resposta, peça a cada leitor a transcrição literal,
    as letras duvidosas e um exemplo da mesma mão que sustente a leitura. Guarde ambas
    as versões antes de as comparar.
 3. Peça a um revisor que tente refutar a leitura preferida. Onde caberia o «a» inicial?
-   Como escreve este punho a sequência «lh»? Registe a objeção mais forte e retire os acessos.
+   A palavra acaba em «-o» ou «-ado»? Registe a objeção mais forte e retire os acessos.
 
 Volte à página inteira e confira quem é padrinho e quem é pai. Dois leitores da mesma
-imagem continuam a ter uma só fonte. Se a dúvida persistir, assinale-a na transcrição
+imagem continuam a ter uma só fonte. Duas leituras pelo mesmo modelo podem repetir o mesmo erro. Se a dúvida persistir, assinale-a na transcrição
 e deixe a filiação em aberto. A decisão cabe a quem assina.
 
 ## Latim

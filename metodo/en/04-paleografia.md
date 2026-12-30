@@ -111,19 +111,20 @@ proposes, you confirm.
 ## When one word decides parentage
 
 If the choice is between «filho» (son) and «afilhado» (godson), try two independent
-readings. Use people or, with permission, separate agents.
+readings. Use people or, with permission from whoever controls sharing rights, separate agents.
 
 1. Apply the [privacy rules](08-privacidade.md) first. If living people are involved or
    sharing rights are unclear, work locally on your own. Give each reader read-only access
    to the authorised extract with neighbouring lines. Exclude the tree, previous chats,
-   other files and network access.
+   other files and network access. Even with browsing disabled, an agent using a remote
+   model sends the extract off the computer.
 2. Withhold the hypothesis and the other answer. Ask each reader for a literal transcription,
-   uncertain letters and a comparison from the same hand. Save both versions before comparing.
+   uncertain letters and a sample from the same hand supporting the reading. Save both versions before comparing.
 3. Ask a reviewer to challenge the preferred reading. Where would the initial «a» fit?
-   How does this hand form «lh»? Record the strongest objection and revoke access.
+   Does the word end in «-o» or «-ado»? Record the strongest objection and revoke access.
 
 Return to the full page and check who is the godfather and who is the father. Two readers
-of the same image still have one source. If doubt remains, mark it in the transcription
+of the same image still have one source. Two readings by the same model can repeat the same error. If doubt remains, mark it in the transcription
 and leave parentage open. Whoever signs the conclusion decides.
 
 ## Latin
