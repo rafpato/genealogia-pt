@@ -2,7 +2,13 @@
 
 Base `988d70c` · [Reviewed change](https://github.com/rafpato/genealogia-pt/compare/988d70c...d5aa9a0d70c45c2d25078c80f1afb610a504d34e) · [Local test log](checks.txt)
 
-**Reproduce on this branch** with `python -m unittest discover -s tests -p test_margins.py -v` after installing the development requirements.
+**Run the six margin tests** in a fresh, full clone of [the fork](https://github.com/rafpato/genealogia-pt) with a Python 3.12 virtual environment active. The tests live on the implementation commit. The evidence branch contains only the reports and replay files.
+
+```sh
+git switch --detach d5aa9a0d70c45c2d25078c80f1afb610a504d34e
+python -m pip install -r requirements-dev.txt Pillow==13.0.0
+python -m unittest discover -s tests -p test_margins.py -v
+```
 
 | Synthetic input | Before | After · [regression tests](https://github.com/rafpato/genealogia-pt/blob/d5aa9a0d70c45c2d25078c80f1afb610a504d34e/tests/test_margins.py) |
 | --- | --- | --- |
@@ -16,10 +22,10 @@ The centre mark deliberately falls outside the crop. Reopen the original for con
 In a full clone of the fork containing both revisions, with Python 3.12 and Pillow 13.0.0, run the following from the repository root. Use a new output directory. The script runs the two pinned copies of the tool in temporary directories.
 
 ```sh
-git show origin/review-evals:margin-sheets/replay.py | python - private/replay
+git show c6629bcd0bc2a23e6489c33b8d5757b59f3b7687:margin-sheets/replay.py | python - private/replay
 ```
 
-The test uses 500 × 700 px pages in order z, a, b, ç with the same basename. At 20% each source strip is 100 × 700 px. The script checks every pixel against the original edge, excluding the label and padding. It replaces temporary paths with relative fixture paths in the published index.
+The test uses 500 × 700 px pages in order z, a, b, ç with the same basename. At 20% each source strip is 100 × 700 px. These strips fit at native size. Larger strips are downscaled to fit 216 × 840 px, so pixel equality does not generalise to them. For this fixture the script checks every pixel against the original edge, excluding the label and padding. It replaces temporary paths with relative fixture paths in the published index.
 
 | Page | Original | Left | Right |
 | --- | --- | --- | --- |

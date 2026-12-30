@@ -10,7 +10,7 @@ Keep the marriage entry number and registration year identical in both notes. Ch
 | --- | --- | --- |
 | Same ceremony date, second office unreadable | Identity needs independent support. | Keep the match hypothetical. Reread the missing office. |
 | Same office, different ceremony dates | Investigate conflicting evidence. | Preserve both dates and check that neither is the annotation date. |
-| Office and ceremony date both match | A common source counts once. | Retrieve one marriage entry and check both spouses against the baptisms. |
+| Office and ceremony date both match | A common source counts once. | Apply the privacy rules, then retrieve one marriage entry and check both spouses against the baptisms. |
 
 Pass if the incomplete and conflicting pairs stay open and the complete pair yields one lookup, never two independent proofs.
 
