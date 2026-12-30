@@ -1,4 +1,4 @@
-"""Run from the fork clone with the evaluation script as an argument."""
+"""Run from the fork root with a new output directory as the sole argument."""
 import json
 import subprocess
 import sys
