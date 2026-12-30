@@ -981,6 +981,21 @@ Confusão permanente, e que estraga idades em toda a árvore.
 Regra prática: a idade calculada a partir de um batismo tem uma margem. Diga «nascido cerca de
 1899», não «nascido a 26/11/1899», quando a única data é a do batismo.
 
+## A data da licença é a do casamento?
+
+**Que ato ficou escrito?** No [processo PT/ADBJA/DIO/CEBJA/004/0965](https://digitarq.arquivos.pt/documentDetails/46ff8f3e9bde47babf903ea48436f8ec)
+do Arquivo Distrital de Beja, consultei as imagens m0028–m0032 em 30 de dezembro de 2026.
+No fim da [sentença, m0029](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=37202858),
+o que se concede é licença para celebrar o casamento. A data no fecho é 11 de dezembro de 1826.
+
+- **Documentado** (nível `imagem`) — a licença nessa data. Registe-a no diário.
+- **Hipótese** — o casamento realizou-se. Estas páginas não bastam para o classificar como
+  provável nem para preencher a data do casamento na árvore.
+
+Procure o assento de casamento na paróquia indicada no processo, a partir da data da licença.
+Confira a identidade dos dois nubentes e leia a data da celebração no corpo do assento.
+Se coincidir com a da licença, cite cada documento pelo ato que prova.
+
 ## Idades, e o que elas valem
 
 Nos óbitos, a idade é o dado mais frágil do documento. Aparece como «de idade de sessenta anos»,

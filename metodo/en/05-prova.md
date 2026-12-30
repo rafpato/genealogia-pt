@@ -87,6 +87,21 @@ reading your log knows exactly what to do next.
 
 Write "born about 1899", not "born 26/11/1899", when the only date is the baptism.
 
+## Is the licence date the wedding date?
+
+**Which act was recorded?** In [file PT/ADBJA/DIO/CEBJA/004/0965](https://digitarq.arquivos.pt/documentDetails/46ff8f3e9bde47babf903ea48436f8ec)
+at the Beja District Archive, I consulted images m0028–m0032 on 30 December 2026.
+The closing lines of the [ruling, m0029](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=37202858),
+grant permission to celebrate the marriage. The ruling is dated 11 December 1826.
+
+- **Documented** (level `imagem`) — the licence on that date. Enter it in the log.
+- **Hypothesis** — the wedding took place. These pages alone cannot make it probable or
+  supply a marriage date for the tree.
+
+Search the marriage register of the parish named in the file from the licence date onwards.
+Check the identities of both parties and read the ceremony date in the body of the entry.
+Even if the dates match, cite each document for the act it proves.
+
 ## Ages, and what they are worth
 
 In death entries the age is the frailest datum: "aged sixty years", "de 62 annos", "aged sixty-two
