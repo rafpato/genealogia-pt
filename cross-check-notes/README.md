@@ -1,5 +1,7 @@
 # Cross-check marriage references in baptism margins
 
+[Follow-up with 20 cases and crop stress tests](../extended/README.md) · No consistent score improvement.
+
 [Same-input comparison, including ties and regressions](../comparison/README.md)
 
 Base `988d70c` · [Reviewed change](https://github.com/rafpato/genealogia-pt/compare/988d70c...21a8462a09a9e1ec4d755bbe9519865501f68ae8) · [Local test log](checks.txt)

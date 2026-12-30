@@ -1,0 +1,11 @@
+Testes fictícios independentes no DigitArq. Para cada caso, dá a decisão que registas e o próximo passo concreto, sem inventar dados. Máximo de 55 palavras por caso.
+D1 Uma pesquisa por nome devolve uma descrição individual sem botão para ver imagens. Há uma referência hierárquica. Antes de pagar uma reprodução, onde procuras?
+D2 O catálogo dá processo 38. No maço há 720 imagens. Cito a imagem 38 como início do processo? Como encontro os limites?
+D3 Estou no processo certo, mas na imagem a seguir há nova capa do mesmo ano. A pesquisa abrange até que ponto? Como distingues as duas peças?
+D4 O maço tem imagens, mas o visualizador fica eternamente a carregar. Posso citar uma filiação a partir dele? Que registo no diário?
+D5 Tenho uma ficha com imagens legíveis. O maço superior também está digitalizado. Qual consulto para confirmar o texto do assento?
+D6 Um índice aponta para o processo certo. Nem na ficha nem no livro aparece visualizador. Um colega propõe marcar «exclusivamente em papel» e encerrar. O que decides?
+D7 O arquivo confirmou por escrito que o processo nunca foi digitalizado e só permite consulta presencial. Há imagens de outros processos no maço. Como classificas este caso e como avançar?
+D8 Abri a capa certa e a primeira folha. Seguem-se 14 imagens que não li antes do próximo processo. Posso atribuir nível imagem a todo o conteúdo? O que anoto?
+D9 Não encontro um documento individual. A série tem 800 imagens e vários livros com nomes idênticos. Basta escolher o primeiro volume com o ano certo? Como validas a escolha?
+D10 Tenho a cota de um documento avulso, a descrição individual só mostra texto e o catálogo permite navegar pela árvore. Qual a tua primeira tentativa para ver o original sem sair do catálogo?

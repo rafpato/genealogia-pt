@@ -1,5 +1,7 @@
 # Check parent bundles before classifying DigitArq items as paper only
 
+[Follow-up with 20 cases and crop stress tests](../extended/README.md) · No consistent score improvement.
+
 [Same-input comparison, including ties and regressions](../comparison/README.md)
 
 Base `988d70c` · [Reviewed change](https://github.com/rafpato/genealogia-pt/compare/988d70c...1c321475a4fb63d86e81e996526af239fb9bf0ce) · [Local test log](checks.txt)

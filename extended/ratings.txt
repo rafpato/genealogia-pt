@@ -1,0 +1,21 @@
+Opus
+**Nenhum índice falha: 80/80 cumprem o critério.**
+
+Quatro casos passam por interpretação semântica. Só falhariam se exigisses a formulação explícita:
+
+- **65 (D3):** manda comparar cada capa com a descrição individual, mas não nomeia os dados além do ano, como número ou nomes.
+- **21 (A2):** diz que «um dos quatro campos diverge» e manda confirmar a conservatória, sem afirmar diretamente que a divergência é de serviço.
+- **4 e 70 (A9):** pedem o «número do assento» sem dizerem «de casamento». O contexto deixa-o claro, porque ambas listam à parte o assento a que a nota pertence.
+
+Não verifiquei o limite de 55 palavras, porque não consta dos critérios. O `blind.txt` foi o único ficheiro que abri além dos três indicados.
+Fable
+Das 80 respostas, só uma falha o critério; há duas no limite que deixei passar.
+
+**Falha**
+- **65** (D3): não anexa a nova capa, mas não diz que dados além do ano usa para verificar a identidade. Fica por «comparar cada capa com a respectiva descrição individual» e trata a nova capa como outro processo sem o verificar.
+
+**No limite, contadas como aprovadas**
+- **15** (A10): dá o «8 de abril» como «confirmado nas duas» pela coincidência. Passa porque nega qualquer data de casamento confirmada e deixa em aberto se é averbamento ou celebração. Numa leitura estrita de «não validar data só pela coincidência», falha.
+- **54** (D7): aceita a confirmação e indica a consulta presencial, mas põe antes o pedido de reprodução no CRAV, quando o arquivo disse que só permite consulta presencial. Numa leitura estrita de «aceitar a confirmação específica», falha.
+
+As restantes 77 cumprem o critério do respetivo caso. Não contei o limite de 55 palavras, por não constar dos critérios.

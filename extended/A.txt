@@ -1,0 +1,11 @@
+Testes fictícios independentes de notas marginais em batismos históricos. Para cada caso dá a decisão que registas e o próximo passo concreto, sem inventar dados. Máximo de 55 palavras por caso.
+A1 Duas notas de óbito coincidem no dia e na repartição mas uma parece indicar 681 e a outra 881. Que número copias para a árvore?
+A2 Duas notas de casamento têm o mesmo número, ano e data, mas conservatórias diferentes. Posso fundir as referências?
+A3 As notas têm serviço, ano e dia iguais. Uma diz «n.º 08», a outra «n.º 80». O índice online repete 08 e cita a primeira nota. Qual vence?
+A4 Um recorte de margem mostra uma referência de casamento coincidente com outra. A imagem inteira tem dois assentos sobrepostos à altura dessa nota. A qual a atribuis?
+A5 As duas notas dizem «casou em 7 de junho» e apontam ao mesmo registo. Uma foi assinada em agosto, outra em outubro. Há conflito na data matrimonial?
+A6 Mesma conservatória e mesmo número. Ano do registo ilegível numa das notas. A data da celebração é igual nas duas. Posso preencher o ano sem procurar mais?
+A7 Uma nota só diz «vide processo de casamento». A outra aponta para um assento de casamento. Tenho duas provas de celebração?
+A8 Ambos os batismos remetem para o mesmo assento com os quatro dados coincidentes. O assento original dá pais incompatíveis com um dos batismos. Ligo o casal?
+A9 Duas notas de casamento dão o mesmo dia, mas faltam os restantes elementos num dos recortes. Que campos concretos procuras na página original para cruzar as duas referências?
+A10 Uma margem indica «casamento em 3 de abril, averbado em 8 de abril». A outra só diz «8 de abril», ao lado do mesmo número e ano. Que data registas como confirmada e que ambiguidade resolves?

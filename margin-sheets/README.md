@@ -1,5 +1,7 @@
 # Generate local contact sheets for manuscript margins
 
+[Follow-up with 20 cases and crop stress tests](../extended/README.md) · No consistent score improvement.
+
 [Same-input comparison, including ties and regressions](../comparison/README.md)
 
 Base `988d70c` · [Reviewed change](https://github.com/rafpato/genealogia-pt/compare/988d70c...d5aa9a0d70c45c2d25078c80f1afb610a504d34e) · [Local test log](checks.txt)

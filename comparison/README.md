@@ -1,5 +1,7 @@
 # What changed on the same inputs?
 
+[Follow-up with 20 cases and crop stress tests](../extended/README.md) · No consistent score improvement.
+
 Exploratory comparison. The [five synthetic questions](cases.txt) and [two criteria per question](rubric.md) were written before the runs. Four fresh sessions received the same questions in Portuguese and one unnamed guide each. No archive access. Each session answered all five questions once. [Full answers by session](responses.json).
 
 Concatenate Portuguese modules 02, 09, 05 and 08 in that order. Before (X7 Fable 5.2, Q3 Opus 5.6) uses 988d70c. After (M8 Fable, K4 Opus) replaces 02 and 09 with 1c32147 and 05 with 21a8462. Both changes were present together. Session instructions were to read only the assigned guide and questions, answer in PT-PT and return only five numbered answers.
