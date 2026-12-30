@@ -4,7 +4,6 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-
 from unittest.mock import patch
 
 try:
@@ -31,24 +30,40 @@ class MarginTests(unittest.TestCase):
             self.assertEqual(strip.size, (2, 20))
             self.assertEqual(strip.getcolors(), [(40, color)])
 
-    def test_order_duplicate_names_and_partial_sheet(self):
+    def test_trace_marks_to_original_pages(self):
+        # Four synthetic pages, two edge marks and a centre-only control.
         paths = []
         for folder in ("z", "a", "b", "ç"):
             path = self.root / folder / "page.png"
             path.parent.mkdir()
-            Image.new("RGB", (80, 40), "red").save(path)
+            page = Image.new("L", (500, 700), 255)
+            if folder == "z":
+                page.paste(0, (20, 200, 80, 240))
+            elif folder == "a":
+                page.paste(0, (220, 200, 280, 240))
+            elif folder == "ç":
+                page.paste(0, (420, 200, 480, 240))
+            page.save(path)
             paths.append(path)
+
         margins.make_sheets(paths, self.output)
         index = json.loads((self.output / "index.json").read_text(encoding="utf-8"))
         self.assertEqual(len(index), 8)
-        self.assertEqual(index["0001"]["source"], str(paths[0].resolve()))
-        self.assertEqual(index["0003"]["source"], str(paths[1].resolve()))
-        self.assertEqual(index["0008"], {
-            "sheet": "sheet-0002.png", "source": str(paths[-1].resolve()), "side": "right"
-        })
-        for key in ("0001", "0008"):
+        marked = []
+        for i in range(8):
+            key = f"{i + 1:04}"
+            sheet_number, column = divmod(i, 6)
+            self.assertEqual(index[key], {
+                "sheet": f"sheet-{sheet_number + 1:04}.png",
+                "source": str(paths[i // 2].resolve()),
+                "side": ("left", "right")[i % 2],
+            })
             with Image.open(self.output / index[key]["sheet"]) as sheet:
-                self.assertEqual(sheet.getpixel((margins.WIDTH // 2, margins.LABEL)), (255, 0, 0))
+                x = column * margins.WIDTH
+                strip = sheet.crop((x, margins.LABEL, x + margins.WIDTH, sheet.height))
+                if strip.convert("L").getextrema()[0] == 0:
+                    marked.append(key)
+        self.assertEqual(marked, ["0001", "0008"])
 
     def test_invalid_width_and_existing_output(self):
         for width in (0, 51):
