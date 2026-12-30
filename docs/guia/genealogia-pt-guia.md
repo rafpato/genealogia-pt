@@ -1006,6 +1006,21 @@ Vale a pena dizer isto em voz alta, porque é contra-intuitivo:
   `quase` não é `documentado`. Use-o para priorizar, não para concluir.
 - **A coincidência de padrinhos.** É um indício forte de aliança familiar. Indício, não prova.
 
+## Dois batismos remetem para o mesmo casamento?
+
+1. Leia cada averbamento na página inteira. Veja a que assento pertence, copie o texto
+   e cite cada batismo em separado. Distinga a data do casamento da data do averbamento.
+2. Ponha lado a lado **conservatória, ano do registo, número do assento de casamento e
+   data da celebração**. Não use o número do batismo. Marque o que falta ou não se lê.
+3. Se os quatro campos coincidirem, peça ou procure esse assento de casamento. Confira
+   ambos os nubentes pela filiação e por outros elementos dos batismos. Se um campo
+   divergir, releia as duas margens e conserve as duas versões até resolver o conflito.
+
+**Teste fictício.** As duas notas dão o mesmo número e ano, mas só uma indica a
+conservatória. Fica uma hipótese. Mesmo que a segunda leitura complete a referência,
+há duas remissões para um único ato. Não as conte como duas provas independentes
+da identidade do casal.
+
 ## Prova de identidade: o teste mínimo
 
 Para juntar dois registos numa só pessoa, exija:

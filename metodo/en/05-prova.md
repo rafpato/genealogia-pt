@@ -107,6 +107,21 @@ Use age to **test** hypotheses, not to create them:
   not "documented". Use it to prioritise, not to conclude.
 - **Shared godparents.** A strong indicator of family alliance. An indicator, not proof.
 
+## Do two baptisms point to the same marriage?
+
+1. Read each marginal note on the full page. Check which entry it belongs to, copy the text
+   and cite each baptism separately. Distinguish the wedding date from the date of the note.
+2. Compare **registry office, registration year, marriage entry number and ceremony date**
+   side by side. Do not use the baptism number. Mark missing or unreadable fields.
+3. If all four fields match, request or locate that marriage entry. Check both spouses
+   against parentage and other details in the baptisms. If a field differs, reread both
+   margins and keep both versions until the conflict is resolved.
+
+**Synthetic test.** Both notes give the same number and year, but only one names the
+registry office. The match remains a hypothesis. Even if a second reading completes the
+reference, two pointers to one act cannot count as two independent proofs of the
+couple's identity.
+
 ## The minimum identity test
 
 To join two records into one person, require:
