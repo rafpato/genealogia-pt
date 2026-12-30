@@ -43,6 +43,27 @@ contrast".
 
 The third row matters: `nada` and "not searched" are results too. They record a conscious decision.
 
+## How much of the book did you see?
+
+Before writing "not found", add a log line for each run of entries. Keep viewer position,
+filename, folio and entry number separate. Follow viewer order. Sorting by internal file
+IDs can put pages out of order.
+
+The Beja District Archive lists 56 images for
+[volume PT/ADBJA/PRQ/MRA04/001/B048](https://digitarq.arquivos.pt/documentDetails/7091775149a649a48e7da0b3bbc8c7a1).
+Here is a **sample** read on 30 December 2026 (level `imagem`).
+
+| Image | Reading |
+| --- | --- |
+| [m0003](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=35974760) | Baptism no. 1, 6 January 1900. |
+| [m0050](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=35974788) | Baptism no. 48, 30 December 1900. |
+| [m0052](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=35974790) | Blank baptism form. |
+
+Reading the endpoints does not establish that all 48 entries were read. Start a new line
+when the event type or year changes. If numbering jumps, record the images on either side,
+check the backs of the leaves and look for duplicates. Leave the interval unchecked until
+you can explain the jump.
+
 ## The log as the chat's memory
 
 An assistant forgets. If the work spans sessions, start the new chat like this:

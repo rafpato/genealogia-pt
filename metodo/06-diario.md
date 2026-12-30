@@ -40,6 +40,26 @@ O campo `próximo` é o que transforma um registo num plano. Escreva-o sempre, m
 Repare na terceira linha: `nada` e «não pesquisado» também são resultado. Registam uma decisão
 consciente.
 
+## Que parte do livro viu?
+
+Antes de escrever «não encontrei», acrescente ao diário uma linha por sequência de atos.
+Separe a posição no visualizador, o nome do ficheiro, o fólio e o número do assento.
+Siga a ordem do visualizador. Ordenar pelos identificadores internos pode trocar as páginas.
+
+No [livro PT/ADBJA/PRQ/MRA04/001/B048](https://digitarq.arquivos.pt/documentDetails/7091775149a649a48e7da0b3bbc8c7a1)
+do Arquivo Distrital de Beja, a lista tem 56 imagens. Eis uma **amostra** lida em
+30 de dezembro de 2026 (nível `imagem`).
+
+| Imagem | O que se lê |
+| --- | --- |
+| [m0003](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=35974760) | Batismo n.º 1, 6 de janeiro de 1900. |
+| [m0050](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=35974788) | Batismo n.º 48, 30 de dezembro de 1900. |
+| [m0052](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=35974790) | Impresso de batismo por preencher. |
+
+Os extremos não garantem que se leram os 48 assentos. Se mudar o tipo de ato ou o ano,
+abra nova linha. Se a numeração saltar, anote as imagens de ambos os lados, reveja os
+versos e procure duplicados. Deixe o intervalo por verificar até explicar o salto.
+
 ## O diário como memória da conversa
 
 Um assistente de conversa esquece. Se o trabalho durar mais de uma sessão, comece a nova conversa
