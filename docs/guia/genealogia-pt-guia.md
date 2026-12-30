@@ -994,7 +994,7 @@ o que se concede é licença para celebrar o casamento. A data no fecho é 11 de
 
 Procure o assento de casamento na paróquia indicada no processo, a partir da data da licença.
 Confira a identidade dos dois nubentes e leia a data da celebração no corpo do assento.
-Se coincidir com a da licença, cite cada documento pelo ato que prova.
+Mesmo que coincida com a da licença, cite cada documento pelo ato que prova.
 
 ## Idades, e o que elas valem
 
