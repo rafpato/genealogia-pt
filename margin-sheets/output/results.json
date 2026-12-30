@@ -1,0 +1,58 @@
+{
+  "grey": {
+    "935aa8f7c35dbbe87497336ce66a59e7d5b7c046": [
+      255,
+      255
+    ],
+    "d5aa9a0d70c45c2d25078c80f1afb610a504d34e": [
+      46,
+      116
+    ]
+  },
+  "marked": [
+    "0001",
+    "0008"
+  ],
+  "strips": {
+    "0001": {
+      "sheet": "sheet-0001.png",
+      "source": "z/page.png",
+      "side": "left"
+    },
+    "0002": {
+      "sheet": "sheet-0001.png",
+      "source": "z/page.png",
+      "side": "right"
+    },
+    "0003": {
+      "sheet": "sheet-0001.png",
+      "source": "a/page.png",
+      "side": "left"
+    },
+    "0004": {
+      "sheet": "sheet-0001.png",
+      "source": "a/page.png",
+      "side": "right"
+    },
+    "0005": {
+      "sheet": "sheet-0001.png",
+      "source": "b/page.png",
+      "side": "left"
+    },
+    "0006": {
+      "sheet": "sheet-0001.png",
+      "source": "b/page.png",
+      "side": "right"
+    },
+    "0007": {
+      "sheet": "sheet-0002.png",
+      "source": "ç/page.png",
+      "side": "left"
+    },
+    "0008": {
+      "sheet": "sheet-0002.png",
+      "source": "ç/page.png",
+      "side": "right"
+    }
+  }
+}

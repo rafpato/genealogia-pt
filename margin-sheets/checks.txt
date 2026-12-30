@@ -1,0 +1,23 @@
+d5aa9a0d70c45c2d25078c80f1afb610a504d34e
+Python 3.12.12
+Pillow 13.0.0
+All good: 59 files, no invisible letter, no order for AI, no hidden text, no pipe to the shell
+...........................................................................................................................................
+----------------------------------------------------------------------
+Ran 139 tests in 0.633s
+
+OK
+docs/: 78 files, 66 sources, guide with 160941 characters
+docs unchanged
+exemplos/familia.json: 5 people, 2 families, no problems
+test_16_bit_greyscale_preserves_contrast (test_margins.MarginTests.test_16_bit_greyscale_preserves_contrast) ... ok
+test_cli_applies_orientation_before_cropping (test_margins.MarginTests.test_cli_applies_orientation_before_cropping) ... ok
+test_edges_and_width (test_margins.MarginTests.test_edges_and_width) ... ok
+test_invalid_width_and_existing_output (test_margins.MarginTests.test_invalid_width_and_existing_output) ... ok
+test_reject_multiple_frames (test_margins.MarginTests.test_reject_multiple_frames) ... ok
+test_trace_marks_to_original_pages (test_margins.MarginTests.test_trace_marks_to_original_pages) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.055s
+
+OK

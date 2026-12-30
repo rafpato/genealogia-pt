@@ -1,0 +1,12 @@
+21a8462a09a9e1ec4d755bbe9519865501f68ae8
+Python 3.12.12
+Pillow 13.0.0
+All good: 59 files, no invisible letter, no order for AI, no hidden text, no pipe to the shell
+.....................................................................................................................................
+----------------------------------------------------------------------
+Ran 133 tests in 0.566s
+
+OK
+docs/: 78 files, 66 sources, guide with 161997 characters
+docs unchanged
+exemplos/familia.json: 5 people, 2 families, no problems
