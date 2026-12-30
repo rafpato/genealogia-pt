@@ -1,0 +1,9 @@
+Item 00079 | hasImages=false | 1865-02-04 to 1865-02-10
+Parent 0285 | hasImages=true | parent ID matches
+Bundle 0285 | 1,908 files in total
+m1837 | fileId=36564141
+m1839 | fileId=36564143
+m1861 | fileId=36564158
+m1863 | fileId=36564178
+PASS | Catalogue dates, parent link, image flags, count and file IDs match.
+Manual review | Read m1837, m1839 and m1861. Check the next cover at m1863.

@@ -1,27 +1,33 @@
-# Check parent bundles before classifying DigitArq items as paper only
+# Three scans match DigitArq item 00079
 
-[Follow-up with 20 cases and crop stress tests](../extended/README.md) · No consistent score improvement.
+The [current guide](https://github.com/TomasVSantos/genealogia-pt/blob/1b00567afc3e4b59a76cc4282f9c0b8d4affe681/metodo/09-bloqueios.md#L21) treats an item with no digital representation as «Só em papel». Following the [proposed parent check](https://github.com/rafpato/genealogia-pt/blob/1c321475a4fb63d86e81e996526af239fb9bf0ce/metodo/09-bloqueios.md#L29-L42) leads to three scans of this marriage file.
 
-[Same-input comparison, including ties and regressions](../comparison/README.md)
+![Item 00079 has no images attached. Its parent bundle contains matching scans at m1837, m1839 and m1861. A different file opens at m1863.](digitarq.png)
 
-Base `988d70c` · [Reviewed change](https://github.com/rafpato/genealogia-pt/compare/988d70c...1c321475a4fb63d86e81e996526af239fb9bf0ce) · [Local test log](checks.txt)
+## Reproduce the finding
 
-**Manual comparison.** Start at item 00079 below. Can you decide whether scans exist from this record alone?
+Arquivo Distrital de Beja · `PT/ADBJA/DIO/CEBJA/003/0285/00079` · consulted 2026-12-30
 
-| Input | Before · [module 02](https://github.com/TomasVSantos/genealogia-pt/blob/988d70c76affce492a0112f7336c3f7c3ffd13c2/metodo/02-territorio.md#L61-L62) and [module 09](https://github.com/TomasVSantos/genealogia-pt/blob/988d70c76affce492a0112f7336c3f7c3ffd13c2/metodo/09-bloqueios.md#L21) | After · [module 09](https://github.com/rafpato/genealogia-pt/blob/1c321475a4fb63d86e81e996526af239fb9bf0ce/metodo/09-bloqueios.md#L29-L42) |
+1. **Catalogue (`catálogo`).** Open [item 00079](https://digitarq.arquivos.pt/documentDetails/b49221a95f0e47b1be7e5ca618e4c69b). Check its dates (4–10 February 1865), the two parties, the groom’s marital status and the bride’s parents. The item has no scans attached.
+2. **Parent (`catálogo`).** Follow the hierarchy to [bundle 0285](https://digitarq.arquivos.pt/documentDetails/402542d8a7694ddbb9229f64cae28918). Its [viewer](https://digitarq.arquivos.pt/fileViewer/402542d8a7694ddbb9229f64cae28918?isRepresentation=false) lists 1,908 images across multiple files.
+3. **Manuscript (`imagem`).** Compare the catalogue description with these three scans. The name matches allow for spelling variations. The links open the archive originals.
+
+| Scan | Where to look | What matches |
 | --- | --- | --- |
-| Item shows no images | The table classifies this as «Só em papel». | Follow the parent link. Bundle 0285 lists 1,908 images. Check m1837–m1862 against the next opening at m1863. |
-| Neither level shows images (synthetic control) | The same classification applies. | Log both checks and seek archive confirmation before claiming paper only. |
+| [m1837 · Opening](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=36564141) | Heading and first lines of the opening text | Both parties, the groom’s status as a widower and the start date of 4 February 1865. |
+| [m1839 · Petition](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=36564143) | First paragraph, where the bride’s parentage is given | The same couple and both parents named for the bride. |
+| [m1861 · Ruling](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=36564158) | Final paragraph and date above the signature | The same couple and the catalogue end date of 10 February 1865. |
 
-Pass if the route finds the bundle and keeps unread pages at catalogue level.
+**Extent of the finding.** The names, parentage and dates together identify the file. [m1863](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=36564178) opens a different file, also dated 1865. The interval m1837–m1862 contains 26 images. Only the three listed above are attributed here. The ruling date alone does not establish a wedding date.
 
-On 2026-12-30 I compared [item 00079](https://digitarq.arquivos.pt/documentDetails/b49221a95f0e47b1be7e5ca618e4c69b) with its [parent 0285](https://digitarq.arquivos.pt/documentDetails/402542d8a7694ddbb9229f64cae28918) at catalogue level (`catálogo`). The item has no attached images and the bundle lists 1,908. At `imagem` level I checked the 1865 opening on [m1837](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=36564141) and the next opening on [m1863](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=36564178). The range is a search aid. I did not transcribe every page.
+**If neither level shows images**, log where you looked and ask the archive before classifying a file as paper only.
 
-**Assessment.** The item lists no images. Its parent lists 1,908. The next file starts at m1863, leaving m1837–m1862 to check. This is a manual walkthrough of the cited instructions. It measures neither user performance nor model accuracy.
+## Optional metadata check
 
-Passed locally with Python 3.12:
+Run `python3 verify.py` from this directory. The [script](verify.py) checks the catalogue dates, the parent relationship, the image flags, the total and four file identifiers. The fourth identifier marks the next file. Compare the [recorded output](check.txt). Python uses the system curl client with certificate verification enabled if its own certificate store cannot validate the connection.
 
-- `python tools/check_hidden_text.py`
-- `python -m unittest discover -s tests` (133 tests)
-- `python tools/build.py`
-- `python tools/gedcom.py exemplos/familia.json --check`
+The script reads metadata only. The manuscript comparisons above require reading the original images. No archive scans are included here.
+
+[Separate evaluation of ten DigitArq scenarios](https://github.com/rafpato/genealogia-pt/blob/574e643200d5100632947129b80601b671500f18/extended/README.md) · No consistent improvement in model scores.
+
+[Implementation diff](https://github.com/rafpato/genealogia-pt/compare/988d70c...1c321475a4fb63d86e81e996526af239fb9bf0ce) · [Local test results](checks.txt) · [Earlier five-case comparison](https://github.com/rafpato/genealogia-pt/blob/574e643200d5100632947129b80601b671500f18/comparison/README.md)
