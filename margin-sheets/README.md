@@ -1,5 +1,7 @@
 # Generate local contact sheets for manuscript margins
 
+[Same-input comparison, including ties and regressions](../comparison/README.md)
+
 Base `988d70c` · [Reviewed change](https://github.com/rafpato/genealogia-pt/compare/988d70c...d5aa9a0d70c45c2d25078c80f1afb610a504d34e) · [Local test log](checks.txt)
 
 **Run the six margin tests** in a fresh, full clone of [the fork](https://github.com/rafpato/genealogia-pt) with a Python 3.12 virtual environment active. The tests live on the implementation commit. The evidence branch contains only the reports and replay files.

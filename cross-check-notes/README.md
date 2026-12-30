@@ -1,5 +1,7 @@
 # Cross-check marriage references in baptism margins
 
+[Same-input comparison, including ties and regressions](../comparison/README.md)
+
 Base `988d70c` · [Reviewed change](https://github.com/rafpato/genealogia-pt/compare/988d70c...21a8462a09a9e1ec4d755bbe9519865501f68ae8) · [Local test log](checks.txt)
 
 **Manual comparison with synthetic inputs.** [Base module 05](https://github.com/TomasVSantos/genealogia-pt/blob/988d70c76affce492a0112f7336c3f7c3ffd13c2/metodo/05-prova.md#L44-L55) already asks whether two sources share an original. [The new procedure](https://github.com/rafpato/genealogia-pt/blob/21a8462a09a9e1ec4d755bbe9519865501f68ae8/metodo/05-prova.md#L121-L135) specifies what to compare before treating the notes as pointers to one act.

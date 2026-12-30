@@ -5,3 +5,5 @@
 - [Cross-check marriage references in baptism margins](cross-check-notes/README.md)
 
 The two method comparisons are manual walkthroughs. The margin tool uses synthetic images only. Each log records the tested commit. Temporary output paths are omitted.
+
+[Same-input comparison and raw results](comparison/README.md)
