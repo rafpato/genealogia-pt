@@ -81,6 +81,22 @@ um próximo passo escrito — que é mais do que a maioria das árvores tem.
 | [`docs/`](docs/) | O sítio publicado no GitHub Pages (gerado). |
 | [`launch/`](launch/) | Metadados, imagem social e anúncios. Ainda não publicados. |
 
+### Procurar averbamentos nas margens
+
+Com Python 3.10 ou superior e Pillow instalado, indique uma pasta nova e as imagens
+locais pela ordem de leitura, uma página por ficheiro. Exemplo com nomes de teste:
+
+```bash
+python tools/margins.py triagem pagina1.jpg pagina2.jpg --percent 20
+```
+
+Cada folha PNG mostra até seis faixas, da esquerda e da direita de cada imagem.
+A largura por margem vai de 1 a 50% (20% por omissão). Procure o número da faixa
+em `triagem/index.json` para recuperar o caminho do original e o lado. Numa página
+dupla, as margens interiores podem ficar de fora. Confirme a leitura e o assento
+na página inteira. Guarde em privado os recortes e o índice, que contém caminhos locais.
+Se ocorrer um erro, descarte a pasta incompleta antes de repetir.
+
 ## O método em treze módulos
 
 Cada módulo resolve um problema concreto, e nenhum deles é «pedir à IA para fazer a árvore».

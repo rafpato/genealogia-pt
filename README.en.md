@@ -82,6 +82,21 @@ written next step — which is more than most trees have.
 | [`docs/`](docs/) | The generated GitHub Pages site. |
 | [`launch/`](launch/) | Metadata, social image, announcements. Not published. |
 
+### Finding marginal notes
+
+With Python 3.10 or later and Pillow installed, supply a new directory and local images in
+reading order, one page per file. Example with test filenames:
+
+```bash
+python tools/margins.py triage page1.jpg page2.jpg --percent 20
+```
+
+Each PNG sheet shows up to six strips, left and right for each image. Width per edge
+ranges from 1 to 50% (default 20%). Look up the strip number in `triage/index.json` for
+the original path and side. Inner margins of two-page spreads may be missed. Confirm
+the reading and entry on the full page. Keep crops and the index private as it includes
+local paths. On error, discard the incomplete directory before retrying.
+
 ## Why this is not just "ask the AI"
 
 Because the model cannot open most Portuguese archives. DigitArq's viewer needs JavaScript; some
