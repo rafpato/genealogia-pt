@@ -22,7 +22,7 @@ The centre mark deliberately falls outside the crop. Reopen the original for con
 In a full clone of the fork containing both revisions, with Python 3.12 and Pillow 13.0.0, run the following from the repository root. Use a new output directory. The script runs the two pinned copies of the tool in temporary directories.
 
 ```sh
-git show c6629bcd0bc2a23e6489c33b8d5757b59f3b7687:margin-sheets/replay.py | python - private/replay
+git show 0bc8ea1c97b71cab8eaeff43954c785a867fa40f:margin-sheets/replay.py | python - private/replay
 ```
 
 The test uses 500 × 700 px pages in order z, a, b, ç with the same basename. At 20% each source strip is 100 × 700 px. These strips fit at native size. Larger strips are downscaled to fit 216 × 840 px, so pixel equality does not generalise to them. For this fixture the script checks every pixel against the original edge, excluding the label and padding. It replaces temporary paths with relative fixture paths in the published index.

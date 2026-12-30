@@ -11,7 +11,7 @@ Base `988d70c` · [Reviewed change](https://github.com/rafpato/genealogia-pt/com
 
 Pass if the route finds the bundle and keeps unread pages at catalogue level.
 
-On 2026-12-30 I compared [item 00079](https://digitarq.arquivos.pt/documentDetails/b49221a95f0e47b1be7e5ca618e4c69b) with its [parent 0285](https://digitarq.arquivos.pt/documentDetails/402542d8a7694ddbb9229f64cae28918) at catalogue level (`catálogo`). The item has no attached images and the bundle lists 1,908. At `imagem` level I checked the 1865 opening on [m1837](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=36564141), [m1862](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=36564159) and the next opening on [m1863](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=36564178). The range is a search aid. I did not transcribe every page.
+On 2026-12-30 I compared [item 00079](https://digitarq.arquivos.pt/documentDetails/b49221a95f0e47b1be7e5ca618e4c69b) with its [parent 0285](https://digitarq.arquivos.pt/documentDetails/402542d8a7694ddbb9229f64cae28918) at catalogue level (`catálogo`). The item has no attached images and the bundle lists 1,908. At `imagem` level I checked the 1865 opening on [m1837](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=36564141) and the next opening on [m1863](https://digitarq.arquivos.pt/api/rdigital/dissemination?fileId=36564178). The range is a search aid. I did not transcribe every page.
 
 **Assessment.** The item lists no images. Its parent lists 1,908. The next file starts at m1863, leaving m1837–m1862 to check. This is a manual walkthrough of the cited instructions. It measures neither user performance nor model accuracy.
 
