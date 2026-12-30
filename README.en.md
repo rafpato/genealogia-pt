@@ -78,7 +78,7 @@ written next step — which is more than most trees have.
 | [`exemplos/`](exemplos/) | GEDCOM, transcription, person cards and log, ready to copy. |
 | [`skills/`](skills/) | An agent skill for Claude, ChatGPT, Vibe, Cursor. |
 | [`integrations/`](integrations/) | Optional MCP server, for people who want automation. |
-| [`tools/`](tools/) | Build the single-file guide, the site, and GEDCOM. |
+| [`tools/`](tools/) | Build margin contact sheets, the single-file guide, the site, and GEDCOM. |
 | [`docs/`](docs/) | The generated GitHub Pages site. |
 | [`launch/`](launch/) | Metadata, social image, announcements. Not published. |
 
@@ -88,12 +88,12 @@ With Python 3.10 or later and Pillow installed, supply a new directory and local
 reading order, one page per file. Example with test filenames:
 
 ```bash
-python tools/margins.py triage page1.jpg page2.jpg --percent 20
+python tools/margins.py private/triage page1.jpg page2.jpg --percent 20
 ```
 
 Each PNG sheet shows up to six strips, left and right for each image. Width per edge
-ranges from 1 to 50% (default 20%). Look up the strip number in `triage/index.json` for
-the original path and side. Inner margins of two-page spreads may be missed. Confirm
+ranges from 1 to 50% (default 20%). Look up the strip number in `private/triage/index.json` for
+the original path and side. Inner margins of two-page spreads may be missed. Use thumbnails only to spot marks. Confirm
 the reading and entry on the full page. Keep crops and the index private as it includes
 local paths. On error, discard the incomplete directory before retrying.
 

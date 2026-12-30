@@ -77,7 +77,7 @@ um próximo passo escrito — que é mais do que a maioria das árvores tem.
 | [`exemplos/`](exemplos/) | GEDCOM, transcrição, fichas e diário, para copiar. |
 | [`skills/`](skills/) | Competência para agentes (Claude, ChatGPT, Vibe, Cursor). |
 | [`integrations/`](integrations/) | MCP opcional, para quem quiser automatizar. |
-| [`tools/`](tools/) | Geração do guia único, do sítio, do GEDCOM, da árvore de ficheiro único e a conferência dos textos e dos endereços. |
+| [`tools/`](tools/) | Geração de folhas de contacto, do guia único, do sítio, do GEDCOM, da árvore de ficheiro único e a conferência dos textos e dos endereços. |
 | [`docs/`](docs/) | O sítio publicado no GitHub Pages (gerado). |
 | [`launch/`](launch/) | Metadados, imagem social e anúncios. Ainda não publicados. |
 
@@ -87,13 +87,13 @@ Com Python 3.10 ou superior e Pillow instalado, indique uma pasta nova e as imag
 locais pela ordem de leitura, uma página por ficheiro. Exemplo com nomes de teste:
 
 ```bash
-python tools/margins.py triagem pagina1.jpg pagina2.jpg --percent 20
+python tools/margins.py private/triagem pagina1.jpg pagina2.jpg --percent 20
 ```
 
 Cada folha PNG mostra até seis faixas, da esquerda e da direita de cada imagem.
 A largura por margem vai de 1 a 50% (20% por omissão). Procure o número da faixa
-em `triagem/index.json` para recuperar o caminho do original e o lado. Numa página
-dupla, as margens interiores podem ficar de fora. Confirme a leitura e o assento
+em `private/triagem/index.json` para recuperar o caminho do original e o lado. Numa página
+dupla, as margens interiores podem ficar de fora. As miniaturas servem apenas para localizar marcas. Confirme a leitura e o assento
 na página inteira. Guarde em privado os recortes e o índice, que contém caminhos locais.
 Se ocorrer um erro, descarte a pasta incompleta antes de repetir.
 

@@ -13,7 +13,12 @@ WIDTH, HEIGHT, LABEL = 220, 840, 30
 def margin(image, side, percent):
     width = max(1, round(image.width * percent / 100))
     x = 0 if side == "left" else image.width - width
-    strip = image.crop((x, 0, x + width, image.height)).convert("RGB")
+    strip = image.crop((x, 0, x + width, image.height))
+    if strip.mode.startswith("I;16"):
+        strip = strip.convert("I").point(lambda value: value * (1 / 257)).convert("L")
+    elif strip.mode in ("I", "F"):
+        raise ValueError(f"Unsupported pixel mode: {strip.mode}")
+    strip = strip.convert("RGB")
     strip.thumbnail((WIDTH - 4, HEIGHT))
     return strip
 
@@ -22,7 +27,7 @@ def make_sheets(paths, output, percent=20):
     """Keep input order and use a unique number for every strip."""
     if not 1 <= percent <= 50:
         raise ValueError("Margin percentage must be between 1 and 50")
-    output.mkdir(mode=0o700)
+    output.mkdir(mode=0o700, parents=True)
     mapping = {}
     for page, path in enumerate(paths):
         with Image.open(path) as source:
