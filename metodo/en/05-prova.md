@@ -113,7 +113,8 @@ Use age to **test** hypotheses, not to create them:
    and cite each baptism separately. Distinguish the wedding date from the date of the note.
 2. Compare **registry office, registration year, marriage entry number and ceremony date**
    side by side. Do not use the baptism number. Mark missing or unreadable fields.
-3. If all four fields match, request or locate that marriage entry. Check both spouses
+3. If all four fields match, follow the [privacy rules](08-privacidade.md)
+   before requesting or locating the marriage entry. Check both spouses
    against parentage and other details in the baptisms. If a field differs, reread both
    margins and keep both versions until the conflict is resolved.
 

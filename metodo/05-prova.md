@@ -124,7 +124,8 @@ Vale a pena dizer isto em voz alta, porque é contra-intuitivo:
    e cite cada batismo em separado. Distinga a data do casamento da data do averbamento.
 2. Ponha lado a lado **conservatória, ano do registo, número do assento de casamento e
    data da celebração**. Não use o número do batismo. Marque o que falta ou não se lê.
-3. Se os quatro campos coincidirem, peça ou procure esse assento de casamento. Confira
+3. Se os quatro campos coincidirem, siga as [regras de privacidade](08-privacidade.md)
+   antes de pedir ou procurar o assento de casamento. Confira
    ambos os nubentes pela filiação e por outros elementos dos batismos. Se um campo
    divergir, releia as duas margens e conserve as duas versões até resolver o conflito.
 
